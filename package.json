@@ -35,7 +35,7 @@
     "gulp-rename": "~1.4.0",
     "gulp-replace": "^1.0.0",
     "gulp-rimraf": "~0.2.2",
-    "gulp-sass": "~4.0.2",
+    "gulp-sass": "~6.0.1",
     "gulp-sass-error": "~1.0.5",
     "gulp-sass-lint": "~1.4.0",
     "gulp-sourcemaps": "~2.6.4",
